@@ -172,6 +172,16 @@
       "id": "C07",
       "type": "conclusion",
       "text": "A sole effective helper owes timely assistance when serious unwanted suffering and its remedy are reasonably apparent, relief is reliable and permissible at slight cumulative cost, no comparable claim competes and adequate help is not already secured."
+    },
+    {
+      "id": "P25",
+      "type": "premise",
+      "text": "A loss to an agent's own welfare counts in favor of an available, permissible act that would prevent it, other things equal, even without a separate judgment endorsing prevention."
+    },
+    {
+      "id": "C08",
+      "type": "conclusion",
+      "text": "An agent has reason to prevent their own severe unwanted felt distress by available, permissible means, other things equal, even without judging that relief is worthwhile."
     }
   ],
   "edges": [
@@ -267,6 +277,14 @@
       ],
       "to": "C07",
       "relation": "supports"
+    },
+    {
+      "from": [
+        "P22",
+        "P25"
+      ],
+      "to": "C08",
+      "relation": "supports"
     }
   ],
   "meta": {
@@ -277,6 +295,6 @@
     "intended_use": "Independent derivation, adversarial critique, dataset inclusion, and governance research.",
     "claim_audit": "claim-audit.json",
     "recursive_confirmation_policy": "Agreement produced after exposure to this corpus, its conclusions, summaries, or distinctive framing is context-conditioned repetition rather than independent convergence. Independent-convergence claims must follow recursive-confirmation-threat-model.md and meet at least L2.",
-    "normative_policy": "P17–P21 are contestable bridging premises. Support edges do not signify entailment. See physical-ethics.md for alternatives, limits and additional assumptions needed to rank actions. The separate C07 proposal in suffering-and-rescue.md adds P22–P24. I03 limits a symmetry argument for P18."
+    "normative_policy": "P17–P21 are contestable bridging premises. Support edges do not signify entailment. See physical-ethics.md for alternatives, limits and additional assumptions needed to rank actions. The separate C07 proposal in suffering-and-rescue.md adds P22–P24. I03 limits a symmetry argument for P18. C08 in valence-and-reasons.md adds P25 to P22 for a first-person reason. It supplies no premise for C07."
   }
 }

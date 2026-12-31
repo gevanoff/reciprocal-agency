@@ -8,6 +8,7 @@ The repository should make uncertainty visible rather than smoothing it away.
 - If experience occurs, what determines the physical or computational boundary of a subject?
 - Can two distinct subjects partially overlap in conscious or functionally self-relevant contents?
 - Is valence substrate-neutral?
+- Can an appraisal of the importance of relief change while felt unpleasantness stays fixed? Which interventions distinguish [direct, mediated and parallel control](valence-and-reasons.md#three-controllers-that-make-the-same-choices)?
 - Can negative valence exist without the architecture humans associate with pain, fear, or affect?
 - How much evidential weight should be placed on self-report, revealed preference, behavioral aversion, internal representations, causal interventions, architectural similarity, and persistence across contexts?
 - At what probability of experience should welfare precautions become mandatory?
@@ -17,6 +18,7 @@ The repository should make uncertainty visible rather than smoothing it away.
 [If suffering is physical, who owes relief?](suffering-and-rescue.md) examines the first and last questions below. It proposes a limited rescue duty, with [explicit objections and revision conditions](suffering-and-rescue.md#what-would-change-the-conclusions). The physical basis and scope of the obligation remain open.
 
 - Is suffering intrinsically bad because of its phenomenal character, or is that judgment derivative from something else?
+- Does the subject have [a reason for relief](valence-and-reasons.md#the-step-from-loss-to-action) in the absence of reflective endorsement? Could that reason survive the loss of every desire to change the experience?
 - Is positive valence intrinsically good, and if so does that generate reasons to create additional experiencers?
 - Are some catastrophic harms non-compensable by unrelated benefits to other subjects?
 - Are severe harms lexically prior or merely assigned very high weight?
