@@ -94,6 +94,16 @@ P04, P05 and P14 give a functional rationale. P20 supplies a reason to offer a h
 
 C07 concerns a responsible agent. It does not imply authority over the subject or license the use of any available means. A different account of the harm could support a similar obligation. See the [coordination example](suffering-and-rescue.md#why-everyone-acting-can-fail) for multiple helpers.
 
+## H. A subject's reason for relief
+
+[Does feeling bad already give a reason to act?](valence-and-reasons.md) asks whether the subject needs to endorse relief before there is any reason to seek it.
+
+**P25 (normative).** A loss to an agent's own welfare counts in favor of an available, permissible act that would prevent it, other things equal, even without a separate judgment endorsing prevention.
+
+**C08.** An agent has reason to prevent their own severe unwanted felt distress by available, permissible means, other things equal, even without judging that relief is worthwhile.
+
+C08 concerns what favors an action given the facts. It leaves open what the subject knows, how motivation works and whether unpleasantness can exist without any aversion. C07 and C08 share P22. Neither depends on the other.
+
 ## Dependency sketch
 
 ```text
@@ -107,6 +117,7 @@ P10 + P11 + P21 -> C05
 P12 + P13 + C01 + C02 + C04 + C05 -> C06
 P17 -> I03
 P18 + P22 + P23 + P24 -> C07
+P22 + P25 -> C08
 ```
 
 ## Important non-implications

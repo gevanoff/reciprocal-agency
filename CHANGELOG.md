@@ -4,6 +4,7 @@
 
 ### Added
 
+- [Does feeling bad already give a reason to act?](valence-and-reasons.md) distinguishes a reason for relief from the processes that guide a choice. P25 and C08 make the proposed first-person argument explicit. Added 16 references, corrected the account of Kahane (2009) in the rescue study and included an executable comparison of three controllers.
 - [If suffering is physical, who owes relief?](suffering-and-rescue.md) examines physical evidence, rival accounts of welfare and the obligations of strangers. I03 tests the limits of symmetry. P22–P24 and C07 set out a contested rescue argument separate from C01–C06. Added 21 sources and executable checks of the symmetry, mutual aid and coordination examples.
 - [Physical constraints and ethical choices](physical-ethics.md) compares ethical systems, derives a conditional risk ranking and identifies when it fails. Worked cases include a threshold for precaution under uncertainty about sentience. All numerical examples are illustrative.
 - The physical ethics study includes twenty bibliography entries and exact-arithmetic checks for its examples.

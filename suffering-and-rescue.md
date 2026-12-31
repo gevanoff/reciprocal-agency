@@ -19,6 +19,8 @@ The suffering up to the moment of choice can be identical in all four cases. Wha
 
 This is a targeted review and argument, written with the earlier [physical ethics study](physical-ethics.md) in view. It examines [P12, P17 and P18](derivation.md) and proposes a limited duty of aid. No new subjects were tested. The agreement and switch examples use stipulated numbers. [Sources](references.bib) are cited by author and year.
 
+A [follow-up on valence and reasons](valence-and-reasons.md) asks what gives the person inside the room a reason to act. It distinguishes a desire that helps constitute unpleasantness from a separate judgment that relief matters.
+
 ## What exactly could be intrinsic?
 
 Use *suffering* here for distress as experienced by a subject, including forms such as terror, grief and despair. Start with severe episodes the subject finds oppressive and wants to end. This selects a clear case. It leaves open whether an infant without a concept of relief suffers, whether all unpleasant sensations qualify, and whether an attitude of rejection is necessary. The selection criterion is neither a requirement for care nor a definition of moral badness.
@@ -80,7 +82,7 @@ A broader account must explain why loss of control, isolation or a threat to a p
 
 | Hypothesis | What explains the loss | Hard case |
 | --- | --- | --- |
-| Felt quality | The way it feels is already a burden. Dislike can register that burden (Kahane 2009). | Can someone genuinely welcome that very quality while it remains unpleasant? |
+| Felt quality | The experience of having and disliking a sensation can be a burden because of how that whole state feels (Kahane 2009, §§II–III). | Can someone genuinely welcome that very quality while it remains unpleasant? |
 | Attitude or endorsement | Resistance to the state constitutes part of the loss, or a positive attitude can defeat the usual disvalue (Bradford 2020). | Welcoming an ordeal as a route to a goal differs from welcoming its unpleasantness itself. Does a subject with limited ability to form attitudes count? |
 | Representation or command | A state presents a bodily condition as bad, or directs protection of a body part (Bain 2019, Klein 2015). | A detached judgment that an injury is bad, or an automated protection instruction, could have similar content. What about the mode of presentation makes undergoing it costly in itself? |
 | Functional organization | The pattern of attention, concern, learning, disruption and regulation could ground the burden without a further irreducible phenomenal property. Frankish (2024) argues that illusionism can preserve concern about pain. | Which organization distinguishes a tormented subject from an unexperienced controller implementing a similar policy? A negative reward or a fluent complaint is inadequate on its own. |

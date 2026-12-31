@@ -9,6 +9,8 @@ Gabe Evanoff raised the following inference in discussion of Antonio Damasio's *
 
 This note extends the [functional-valence checklist](valence-inference-checklist.md), particularly causal efficacy, specificity, temporal integration, and dissociation. It does not modify the project's core argument or establish phenomenal experience.
 
+The [comparison of three controllers](valence-and-reasons.md#three-controllers-that-make-the-same-choices) tests how much a behavioral result can tell an investigator about direct use of a valuation signal. The accompanying argument separates causal influence from a subject's reason for action.
+
 ## Human evidence and its limits
 
 Damasio (1994) argues that emotion and bodily regulation contribute to practical reasoning. Bechara et al. (1994) reported impaired real-life and experimental decision-making following ventromedial prefrontal damage despite otherwise preserved intellectual functions. This motivates separating explicit problem-solving ability from effective practical judgment; a lesion is not a selective removal of all emotion.

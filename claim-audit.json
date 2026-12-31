@@ -1339,6 +1339,89 @@
         }
       ],
       "source_note": "This is one sufficient route to a limited obligation. Neither a definition of all duties of aid nor a general power to override refusal is proposed."
+    },
+    {
+      "id": "P25",
+      "origin": "project_synthesis",
+      "claim_class": "normative",
+      "potential_conflicts": [
+        "Assuming that a welfare difference always has practical authority for its subject."
+      ],
+      "falsifiers_or_weakeners": [
+        "An otherwise costless opportunity to avert a serious personal loss where lack of reflective endorsement alone removes every consideration for acting. An account grounding all practical authority in endorsed ends would challenge the bridge."
+      ],
+      "independence_requirements": [
+        "Vary the subject's capacity for reflective endorsement while preserving their other concerns, knowledge and ability to act. Elicit welfare judgments separately from reasons for action."
+      ],
+      "status": "contested",
+      "origin_detail": "First-person argument in valence-and-reasons.md, 2026-12-31. Written with prior exposure to the project.",
+      "dependencies": [],
+      "source_links": [
+        {
+          "kind": "bibliography",
+          "id": "lord2018rational",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "sobel2016subjectivism",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "kahane2009pain",
+          "path": "references.bib"
+        }
+      ],
+      "source_note": "These authors distinguish access, sources of reasons and temporal scope. P25 is a disputed project premise. The switch case tests its endorsement clause for distress and leaves other welfare losses open."
+    },
+    {
+      "id": "C08",
+      "origin": "project_synthesis",
+      "claim_class": "normative",
+      "potential_conflicts": [
+        "Equating absence of a reflective judgment with absence of every desire or appraisal."
+      ],
+      "falsifiers_or_weakeners": [
+        "Reject P22 or P25, or give a case satisfying both in which a permissible means that prevents the severe distress at no other cost receives no support from the subject's stake."
+      ],
+      "independence_requirements": [
+        "Present versions with and without a verbal verdict, a tacit evaluation and a working switch. Check which combinations are coherent under each theory before comparing answers."
+      ],
+      "status": "contested",
+      "origin_detail": "First-person argument in valence-and-reasons.md, 2026-12-31. Written with prior exposure to the project.",
+      "dependencies": [
+        "P22",
+        "P25"
+      ],
+      "source_links": [
+        {
+          "kind": "bibliography",
+          "id": "martinez2015reasons",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "brady2018painfulness",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "yum2025euthyphro",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "barlassina2019imperativism",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "jefferson2019empathy",
+          "path": "references.bib"
+        }
+      ],
+      "source_note": "A fact-relative reason for the subject, conditional on P22 and P25. The sources offer rival explanations and extensions. This conclusion leaves bare valence, the causal route, access and obligations of others unresolved."
     }
   ]
 }
