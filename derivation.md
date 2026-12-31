@@ -20,9 +20,9 @@ These are proposed support relations. A risk prediction alone makes no moral dem
 
 **P19 (normative).** Credible risks count before certainty. Other things equal, the case for prevention strengthens with probability, severity, duration and number exposed. Include costs of intervention and delay.
 
-**C01.** Where there is non-trivial evidence of possible experience, precaution is warranted in proportion to probability, severity, and scale.
+**C01.** Where a choice can credibly affect the risk of severe suffering, take precautions proportionate to the probability, severity, duration and scale of harm, accounting for the costs of action, inaction and delay.
 
-Here “in proportion” means responsive to the stakes, with costs and alternatives held in view. A linear formula, a probability threshold and an obligation to pick a particular remedy each require further premises.
+Evidence of possible experience alone does not establish that this choice can cause or relieve suffering. “Proportionate” means responsive to the stakes. A linear formula, a probability threshold and an obligation to pick a particular remedy each require further premises.
 
 ## B. Agency and standing
 

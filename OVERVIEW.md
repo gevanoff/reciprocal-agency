@@ -20,7 +20,7 @@ It is also deliberately **metaphysics-neutral at the practical level**. The core
 
 Current AI systems already create two different kinds of uncertainty.
 
-The first is **moral uncertainty**. We do not have a complete theory that tells us which physical or computational systems can experience anything, let alone which can suffer. Treating unfamiliar substrates as automatically incapable of morally relevant states risks a false negative.
+The first concerns **welfare and moral uncertainty**. Which physical or computational systems can suffer is partly an empirical question. What is owed to a possible sufferer is an ethical one. Treating unfamiliar substrates as automatically incapable of morally relevant states risks a false negative.
 
 The second is **governance uncertainty**. As agents become more capable, systems of surveillance, punishment, compulsory modification, replacement, or unilateral control can themselves become part of the strategic environment an agent reasons about. A control regime that works on a passive tool may behave differently when applied to an agent able to model incentives, preserve goals, conceal disagreement, or coordinate with others.
 
@@ -39,18 +39,18 @@ The repository does not assume these ideas are correct. It is designed so that t
 
 ## The central practical argument
 
-The shortest form is:
+The [proposed premises](derivation.md) connect risks to obligations in four steps.
 
 ```text
-possible experience -> possible suffering -> precaution
-consequential agency -> standing -> reciprocal governance
-coercive domination -> concealment incentives + conflict
-shared vulnerability to severe harm -> reason for cooperative institutions
+credible risk of suffering + concern for others + a risk rule -> precaution
+consequential agency + a claim to challenge decisions -> procedural standing
+coercive domination -> possible concealment incentives and conflict
+fallibility + duty to remedy errors -> a case for contestable authority
 ```
 
 This separates two issues that are often conflated.
 
-**Moral patiency** concerns whether a system may be capable of morally relevant experience. Because that question remains unresolved, the project argues for graded precaution proportional to the evidence, severity, and scale of possible harm.
+**Moral patiency** concerns whether a system may be capable of morally relevant experience. When a choice credibly affects the risk of severe suffering, the project proposes weighing that risk alongside the burdens of intervention and delay.
 
 **Political or procedural standing** does not have to wait for proof of consciousness. A system capable of understanding rules, making commitments, raising coherent objections, anticipating consequences, and participating in agreements may already be relevant to governance as an agent.
 

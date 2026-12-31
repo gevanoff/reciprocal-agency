@@ -243,14 +243,14 @@
       ],
       "falsifiers_or_weakeners": [
         "Cases where proportional precaution reliably increases expected severe harm",
-        "Inability to define non-trivial evidence or proportionality without paralysis"
+        "Inability to define credible risk or proportionality without paralysis"
       ],
       "independence_requirements": [
         "Blind derivation from uncertainty and asymmetric-error premises",
         "Adversarial cost analysis"
       ],
       "status": "contested",
-      "origin_detail": "Initial repository formulation; see CONTRIBUTORS.md and Git history. Pre-repository conversational priority has not been reconstructed at proposition-level granularity.",
+      "origin_detail": "Initial repository formulation; see CONTRIBUTORS.md and Git history. Pre-repository conversational priority has not been reconstructed at proposition-level granularity. Narrowed on 2026-12-31 to require a credible connection between the choice and severe suffering. See physical-ethics.md.",
       "dependencies": [
         "I01",
         "P03",
