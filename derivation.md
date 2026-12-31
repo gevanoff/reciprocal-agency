@@ -1,6 +1,6 @@
 # Stepwise Derivation
 
-These are proposed support relations. A risk prediction alone makes no moral demand. The five **normative premises P17–P21** identify judgments needed to get from observations to the project's recommendations. P12 is itself evaluative. Rejecting a premise can preserve an empirical finding while changing its practical force.
+These are proposed support relations. A risk prediction alone makes no moral demand. The five **normative premises P17–P21** in the core argument identify judgments needed to get from observations to the project's recommendations. P12 is itself evaluative. Rejecting a premise can preserve an empirical finding while changing its practical force.
 
 [How far can physical facts take ethics?](physical-ethics.md) compares rival starting points, derives a limited rule for ranking risks and provides [worked choices](physical-ethics.md#a-procedure-for-action). The [graph](argument.json) and [claim audit](claim-audit.json) distinguish the support for each proposition from the challenges to it.
 
@@ -78,6 +78,22 @@ P04, P05 and P14 give a functional rationale. P20 supplies a reason to offer a h
 
 **C06.** A defensible practical target is to minimize severe suffering across plausible experiencers while preserving distributed correction, reciprocal standing, and resistance to concentrated unaccountable power.
 
+## G. A limited duty of rescue
+
+[If suffering is physical, who owes relief?](suffering-and-rescue.md) tests a further route from the subject's loss to assistance by others. The new claims below are proposals. The earlier conclusions do not depend on accepting them.
+
+**I03.** A rule giving everyone a reason to relieve only their own suffering survives a consistent change of names. That symmetry test alone cannot establish P18.
+
+**P22 (normative).** Severe unwanted felt distress counts against the welfare of its subject even when it causes no further loss.
+
+**P23 (normative).** Between public rules that respect independent constraints, reject a rule if the strongest individual objection to it decisively outweighs every objection to the alternative. Represent the interests of those unable to speak for themselves.
+
+**P24 (normative).** In a choice between always optional aid and a limited duty of easy rescue, the objection to enduring preventable severe distress outweighs the objection to a slight cumulative burden of helping, absent comparably serious competing claims.
+
+**C07.** A sole effective helper owes timely assistance when serious unwanted suffering and its remedy are reasonably apparent, relief is reliable and permissible at slight cumulative cost, no comparable claim competes and adequate help is not already secured.
+
+C07 concerns a responsible agent. It does not imply authority over the subject or license the use of any available means. A different account of the harm could support a similar obligation. See the [coordination example](suffering-and-rescue.md#why-everyone-acting-can-fail) for multiple helpers.
+
 ## Dependency sketch
 
 ```text
@@ -89,6 +105,8 @@ I02 + P16 -> C03
 P08 + P09 + C03 -> C04
 P10 + P11 + P21 -> C05
 P12 + P13 + C01 + C02 + C04 + C05 -> C06
+P17 -> I03
+P18 + P22 + P23 + P24 -> C07
 ```
 
 ## Important non-implications

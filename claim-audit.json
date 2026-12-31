@@ -55,9 +55,49 @@
           "kind": "bibliography",
           "id": "crook2021octopus",
           "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "leknes2013context",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "corder2019amygdala",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "feinstein2016preserved",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "loffler2018control",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "cassell1982suffering",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "chikazoe2014affect",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "woo2014rejection",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "klein2015commands",
+          "path": "references.bib"
         }
       ],
-      "source_note": "Source links identify relevant support or context, not automatic entailment; inspect limitations and proposition mappings. Human pain dissociation and octopus conditioning constrain proxy interpretations only."
+      "source_note": "Source links identify relevant support or context, not automatic entailment; inspect limitations and proposition mappings. Human pain dissociation and octopus conditioning constrain proxy interpretations only. See suffering-and-rescue.md for the limits of stimulus, reflex, anatomy and appraisal as measures of suffering. These sources do not establish P22 or any obligation."
     },
     {
       "id": "P02",
@@ -210,9 +250,19 @@
           "kind": "bibliography",
           "id": "goodman2024shantideva",
           "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "myers2025neutral",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "darwall2006standpoint",
+          "path": "references.bib"
         }
       ],
-      "source_note": "Philosophical context only. The authors need not accept this formulation or its extension across substrates."
+      "source_note": "Philosophical context only. The authors need not accept this formulation or its extension across substrates. See I03 on the limits of symmetry and C07 on the additional case for a specific duty."
     },
     {
       "id": "P19",
@@ -1113,6 +1163,182 @@
         }
       ],
       "source_note": "Source links identify relevant support or context, not automatic entailment; inspect limitations and proposition mappings."
+    },
+    {
+      "id": "I03",
+      "origin": "project_synthesis",
+      "claim_class": "formal_inference",
+      "potential_conflicts": [
+        "reading relevance as mere invariance under renaming"
+      ],
+      "falsifiers_or_weakeners": [
+        "If P17 already rules out self-relative concern on substantive grounds, the narrow test does not exhaust P17."
+      ],
+      "independence_requirements": [
+        "Reconstruct the relation under joint and separate relabeling before reading the supplied proof."
+      ],
+      "status": "provisionally_supported",
+      "origin_detail": "Follow-up analysis in suffering-and-rescue.md, 2026-12-31. Written with prior exposure to the project.",
+      "dependencies": [
+        "P17"
+      ],
+      "source_links": [],
+      "source_note": "Finite countermodel to deriving P18 solely from a label-invariance reading of P17. See tests/test_suffering_and_rescue.py. No external discovery or empirical result is claimed."
+    },
+    {
+      "id": "P22",
+      "origin": "project_synthesis",
+      "claim_class": "normative",
+      "potential_conflicts": [
+        "relying on judgments elicited by already unwanted episodes"
+      ],
+      "falsifiers_or_weakeners": [
+        "An episode that remains equally distressing and unwanted yet carries no burden in itself, or a satisfactory account of all apparent loss solely through downstream effects."
+      ],
+      "independence_requirements": [
+        "Vary consequences and endorsement separately. Compare immediate disvalue, attitudinal and instrumental accounts."
+      ],
+      "status": "contested",
+      "origin_detail": "Follow-up analysis in suffering-and-rescue.md, 2026-12-31. Written with prior exposure to the project.",
+      "dependencies": [],
+      "source_links": [
+        {
+          "kind": "bibliography",
+          "id": "bain2019painkillers",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "bradford2020badness",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "kahane2010first",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "sinhababu2024hedonism",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "mendola2006natural",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "frankish2024illusionism",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "korsgaard1983distinctions",
+          "path": "references.bib"
+        }
+      ],
+      "source_note": "The sources defend or challenge rival accounts of badness. This is a welfare judgment, without a commitment to a particular neural identity."
+    },
+    {
+      "id": "P23",
+      "origin": "project_synthesis",
+      "claim_class": "normative",
+      "potential_conflicts": [
+        "prioritizing individual objections over aggregated benefits"
+      ],
+      "falsifiers_or_weakeners": [
+        "A case where many modest claims should override the strongest individual complaint, or representation distorts the affected interest."
+      ],
+      "independence_requirements": [
+        "Elicit objections for helpers, dependents and silent subjects independently of the proposed verdict."
+      ],
+      "status": "contested",
+      "origin_detail": "Follow-up analysis in suffering-and-rescue.md, 2026-12-31. Written with prior exposure to the project.",
+      "dependencies": [],
+      "source_links": [
+        {
+          "kind": "bibliography",
+          "id": "scanlon1998owe",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "myers2025neutral",
+          "path": "references.bib"
+        }
+      ],
+      "source_note": "The rule adapts the idea of reasonable rejection. Extending representation to subjects unable to negotiate is a further project proposal."
+    },
+    {
+      "id": "P24",
+      "origin": "project_synthesis",
+      "claim_class": "normative",
+      "potential_conflicts": [
+        "underestimating cumulative burdens or the value of discretion"
+      ],
+      "falsifiers_or_weakeners": [
+        "A defensible liberty to refuse even trivial assistance in the stipulated case."
+      ],
+      "independence_requirements": [
+        "Test isolated, repeatedly imposed and unfairly distributed burdens separately."
+      ],
+      "status": "contested",
+      "origin_detail": "Follow-up analysis in suffering-and-rescue.md, 2026-12-31. Written with prior exposure to the project.",
+      "dependencies": [],
+      "source_links": [
+        {
+          "kind": "bibliography",
+          "id": "singer1972famine",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "murphy2000demands",
+          "path": "references.bib"
+        }
+      ],
+      "source_note": "These works motivate or constrain a comparison of burdens. The ranking is a proposed value judgment."
+    },
+    {
+      "id": "C07",
+      "origin": "project_synthesis",
+      "claim_class": "normative_policy",
+      "potential_conflicts": [
+        "mistaking an obligation to secure help for authority to control a subject"
+      ],
+      "falsifiers_or_weakeners": [
+        "A justified refusal to provide any help despite satisfying all conditions. A refused method or a dangerous rescue changes the case."
+      ],
+      "independence_requirements": [
+        "Vary the presence of other helpers, valid refusal and responsibility for the harm while holding the distress fixed."
+      ],
+      "status": "contested",
+      "origin_detail": "Follow-up analysis in suffering-and-rescue.md, 2026-12-31. Written with prior exposure to the project.",
+      "dependencies": [
+        "P18",
+        "P22",
+        "P23",
+        "P24"
+      ],
+      "source_links": [
+        {
+          "kind": "bibliography",
+          "id": "darwall2006standpoint",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "mill1859liberty",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "collins2013collectives",
+          "path": "references.bib"
+        }
+      ],
+      "source_note": "This is one sufficient route to a limited obligation. Neither a definition of all duties of aid nor a general power to override refusal is proposed."
     }
   ]
 }
