@@ -2,6 +2,18 @@
 
 All notable substantive changes to the argument corpus should be recorded here. Editorial changes that do not alter meaning may be omitted.
 
+## Unreleased — 2026-12-31
+
+### Added
+
+- [Physical constraints and ethical choices](physical-ethics.md) compares ethical systems, derives a conditional risk ranking and identifies when it fails. Worked cases include a threshold for precaution under uncertainty about sentience. All numerical examples are illustrative.
+- Twenty bibliography entries and exact-arithmetic checks for the examples.
+
+### Changed
+
+- Made the proposed normative premises P17–P21 explicit in the derivation, argument graph and proposition audit. The support for I01, C01, C02 and C05 now identifies the added judgments. C06 inherits them. Existing conclusion IDs and contested status are preserved.
+- Restored P14–P16 to the prose dependency sketch to match the existing machine-readable argument.
+
 ## Unreleased — 2026-10-06
 
 ### Added

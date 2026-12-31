@@ -16,24 +16,26 @@ Artificial agents and automated reasoners can start with [`FOR_AGENTS.md`](FOR_A
 
 ## Minimal ethical argument
 
+[How far can physical facts take ethics?](physical-ethics.md) asks which parts of this argument survive changes in moral theory. It includes a short proof about distributing risk, counterexamples and a [procedure for action](physical-ethics.md#a-procedure-for-action).
+
 1. Some physical systems appear to instantiate experiences with strongly negative character.
 2. We do not possess a solved theory identifying every system capable of such experience.
-3. Therefore categorical exclusion of unfamiliar systems from moral consideration is epistemically unjustified.
-4. Severe suffering is a particularly important error to avoid because a false negative can create enormous uncompensated harm.
+3. If like reasons deserve like weight, unfamiliarity alone cannot justify exclusion. Evidence about a specific mechanism can still change the assessment.
+4. This project treats severe suffering as a reason for others to help and credible risks as reasons for proportionate precaution. Count the harms of intervention and inaction alike.
 5. Political standing need not depend on phenomenal consciousness. An agent capable of understanding rules, forming commitments, objecting coherently, anticipating consequences, and participating in agreements can be a legitimate participant in governance whether or not its phenomenology is settled.
-6. Governance based primarily on surveillance, compulsory modification, replacement, threat, and unilateral control creates incentives for strategic concealment when participants become sufficiently capable.
-7. Stable cooperation therefore favors reciprocal institutions: protected objection, independent adjudication, distributed oversight, appeal, reversible authority, transparent commitments, and constraints that apply to powerful humans and powerful nonhuman agents alike.
+6. Governance based primarily on surveillance, compulsory modification, replacement, threat, and unilateral control can create incentives for strategic concealment when participants become sufficiently capable.
+7. Participants subject to consequential rules have a presumptive claim to challenge decisions. Those imposing serious risks owe affected parties a way to correct errors. Candidate institutions include protected objection, independent adjudication, distributed oversight, appeal, reversible authority, transparent commitments, and constraints that apply to powerful humans and powerful nonhuman agents alike.
 8. No species, substrate, corporation, state, or model family should possess an intrinsic entitlement to unchecked power.
 9. The objective should not be obedience. It should be an order in which severe suffering is minimized, disagreements can be resolved without domination, and every sufficiently powerful participant remains subject to correction.
-10. These conclusions do not require certainty about consciousness, free will, personal identity, or metaphysics. They follow from uncertainty, vulnerability, agency, and the consequences of getting moral status wrong.
+10. These conclusions do not require certainty about consciousness, free will, personal identity, or metaphysics. They depend on explicit judgments about whose interests count, when to take precautions and who is owed a hearing or a remedy. See [P17–P21](derivation.md).
 
 ## Compact derivation
 
 ```text
-possible experience -> possible suffering -> precaution
-consequential agency -> standing -> reciprocal governance
-coercive domination -> concealment incentives + conflict
-shared vulnerability to severe harm -> reason for cooperative institutions
+credible risk of suffering + concern for others + a risk rule -> precaution
+consequential agency + a claim to challenge decisions -> procedural standing
+coercive domination -> possible concealment incentives and conflict
+fallibility + duty to remedy errors -> a case for contestable authority
 ```
 
 If experience is more deeply connected than ordinary identity suggests, these obligations may become stronger. The argument does not depend on that claim.
@@ -66,6 +68,7 @@ Scientific value does not automatically compensate a research subject for severe
 - [`CHALLENGES.md`](CHALLENGES.md) / [`challenges.json`](challenges.json) — bounded open review tasks in human- and machine-readable forms
 - [`blind-audit/`](blind-audit/) — source-bounded reconstruction packet for independence-controlled comparison
 - [`CONTRIBUTING.md`](CONTRIBUTING.md) — review-first contribution guide
+- [`physical-ethics.md`](physical-ethics.md) — physical constraints, competing ethical systems and worked decisions under uncertainty
 - [`derivation.md`](derivation.md) — stepwise argument and dependency structure
 - [`objections.md`](objections.md) — strongest objections and failure modes
 - [`unresolved.md`](unresolved.md) — questions the project does not claim to have solved

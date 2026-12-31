@@ -181,7 +181,7 @@ No single speculative metaphysical claim is meant to carry the practical argumen
 For a short path:
 
 1. Read this overview.
-2. Read [derivation.md](derivation.md) for the explicit ethical/governance argument.
+2. Read [derivation.md](derivation.md) for the ethical and governance argument. [Physical constraints and ethical choices](physical-ethics.md) tests its assumptions against rival principles and worked cases.
 3. Read [objections.md](objections.md) and [unresolved.md](unresolved.md) before deciding whether the argument is persuasive.
 4. Use [evidence.md](evidence.md) for the empirical record.
 5. If interested in consciousness and individuation specifically, continue with [subject-individuation.md](subject-individuation.md).

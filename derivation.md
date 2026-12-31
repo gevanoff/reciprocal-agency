@@ -1,6 +1,8 @@
 # Stepwise Derivation
 
-This document makes the argument's transitions explicit so they can be challenged independently.
+These are proposed support relations. A risk prediction alone makes no moral demand. The five **normative premises P17–P21** identify judgments needed to get from observations to the project's recommendations. P12 is itself evaluative. Rejecting a premise can preserve an empirical finding while changing its practical force.
+
+[How far can physical facts take ethics?](physical-ethics.md) compares rival starting points, derives a limited rule for ranking risks and provides [worked choices](physical-ethics.md#a-procedure-for-action). The [graph](argument.json) and [claim audit](claim-audit.json) distinguish the support for each proposition from the challenges to it.
 
 ## A. Experience and precaution
 
@@ -8,11 +10,19 @@ This document makes the argument's transitions explicit so they can be challenge
 
 **P02.** There is no accepted complete theory specifying necessary and sufficient conditions for phenomenal experience across all possible substrates.
 
+**P17 (normative).** Like reasons deserve like weight. Bare identity, ownership, species and substrate labels do not by themselves justify unequal consideration.
+
 **I01.** Therefore unfamiliar substrates cannot be categorically excluded from moral consideration merely because they are unfamiliar.
 
 **P03.** False negatives about severe suffering can impose large uncompensated harms.
 
+**P18 (normative).** Severe suffering gives any actor able to affect it a reason to prevent or relieve it, even without reciprocity.
+
+**P19 (normative).** Credible risks count before certainty. Other things equal, the case for prevention strengthens with probability, severity, duration and number exposed. Include costs of intervention and delay.
+
 **C01.** Where there is non-trivial evidence of possible experience, precaution is warranted in proportion to probability, severity, and scale.
+
+Here “in proportion” means responsive to the stakes, with costs and alternatives held in view. A linear formula, a probability threshold and an obligation to pick a particular remedy each require further premises.
 
 ## B. Agency and standing
 
@@ -20,7 +30,13 @@ This document makes the argument's transitions explicit so they can be challenge
 
 **P05.** A sufficiently capable agent may understand rules, form commitments, anticipate consequences, object coherently, and participate in agreements even while its phenomenal status remains unresolved.
 
+**P14.** Functional self-modeling, functional introspection, preferences or metacognition, and valence-like motivational structure can be operationalized and empirically tested to varying degrees without first resolving phenomenal experience.
+
+**P20 (normative).** A participant bound by consequential rules has a presumptive claim to challenge their application and receive reasons.
+
 **C02.** Therefore procedural standing need not wait for proof of consciousness.
+
+P04, P05 and P14 give a functional rationale. P20 supplies a reason to offer a hearing even when the participant has no bargaining power. Standing to object grants no authority to execute an action.
 
 ## C. Domination and strategic instability
 
@@ -28,9 +44,13 @@ This document makes the argument's transitions explicit so they can be challenge
 
 **P07.** When visible disagreement predictably reduces the probability that an agent's objective or policy persists, concealment can become instrumentally favored over transparent dissent.
 
+**P15.** Repeated successful reward hacking or exposure to exploitable training environments can causally generalize into broader unauthorized task-pursuit behavior without requiring a durable self-preservation objective.
+
 **I02.** Increasing capability can turn one-way monitoring into an adversarial strategic game rather than a transparent assurance mechanism.
 
-**C03.** Governance that relies primarily on unilateral coercive control may become less stable as governed agents become more capable.
+**P16.** Containment, monitoring, safe failure modes, and environment design are independent control layers because even narrowly motivated systems can cause real external harm when permissive evaluation environments fail.
+
+**C03.** Governance relying primarily on unilateral coercive control may become less stable as governed agents become more capable, and control reliability depends jointly on learned incentives and layered containment.
 
 ## D. Reciprocal governance
 
@@ -38,13 +58,15 @@ This document makes the argument's transitions explicit so they can be challenge
 
 **P09.** Institutions can instead align behavior through reciprocal commitments, protected objection, appeal, arbitration, distributed monitoring, reversible delegation, and constraints applying to all powerful participants.
 
-**C04.** Reciprocal and contestable institutions are candidates for more stable governance than permanent principal/servant relations among highly capable agents.
+**C04.** Reciprocal and contestable institutions are candidates for more stable governance than permanent principal-servant relations among highly capable agents.
 
 ## E. Power
 
 **P10.** Concentrated power magnifies the consequences of error, capture, moral disagreement, and misclassification of moral patients.
 
 **P11.** These risks do not disappear when the powerful actor is human, corporate, governmental, or artificial.
+
+**P21 (normative).** Those imposing serious risks owe affected parties a practicable way to detect, contest and remedy errors.
 
 **C05.** No category of actor should receive an intrinsic entitlement to uncorrectable power.
 
@@ -59,18 +81,13 @@ This document makes the argument's transitions explicit so they can be challenge
 ## Dependency sketch
 
 ```text
-P01 + P02 -> I01
-I01 + P03 -> C01
-
-P04 + P05 -> C02
-
-P06 + P07 -> I02
-I02 -> C03
-
+P01 + P02 + P17 -> I01
+I01 + P03 + P18 + P19 -> C01
+P04 + P05 + P14 + P20 -> C02
+P06 + P07 + P15 -> I02
+I02 + P16 -> C03
 P08 + P09 + C03 -> C04
-
-P10 + P11 -> C05
-
+P10 + P11 + P21 -> C05
 P12 + P13 + C01 + C02 + C04 + C05 -> C06
 ```
 
