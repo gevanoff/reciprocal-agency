@@ -45,9 +45,19 @@
           "kind": "bibliography",
           "id": "shiller2024welfare",
           "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "rainville1997pain",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "crook2021octopus",
+          "path": "references.bib"
         }
       ],
-      "source_note": "Source links identify relevant support or context, not automatic entailment; inspect limitations and proposition mappings."
+      "source_note": "Source links identify relevant support or context, not automatic entailment; inspect limitations and proposition mappings. Human pain dissociation and octopus conditioning constrain proxy interpretations only."
     },
     {
       "id": "P02",
@@ -95,6 +105,36 @@
       "source_note": "Source links identify relevant support or context, not automatic entailment; inspect limitations and proposition mappings."
     },
     {
+      "id": "P17",
+      "origin": "project_synthesis",
+      "claim_class": "normative",
+      "potential_conflicts": [
+        "assumes impartial relevance across unfamiliar cases"
+      ],
+      "falsifiers_or_weakeners": [
+        "A defensible distinction based on identity alone after holding mechanisms, relationships, evidence and consequences fixed."
+      ],
+      "independence_requirements": [
+        "Compare matched cases with actor and patient labels swapped. Retain reasoned partialist objections."
+      ],
+      "status": "contested",
+      "origin_detail": "Proposed in physical-ethics.md (2026-12-31) to make a value judgment explicit. Developed with knowledge of the corpus.",
+      "dependencies": [],
+      "source_links": [
+        {
+          "kind": "bibliography",
+          "id": "sidgwick1907methods",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "goodman2024shantideva",
+          "path": "references.bib"
+        }
+      ],
+      "source_note": "Philosophical context only. The authors need not accept this formulation or its extension across substrates."
+    },
+    {
       "id": "I01",
       "origin": "joint_dialogue",
       "claim_class": "normative_inference",
@@ -113,7 +153,8 @@
       "origin_detail": "Initial repository formulation; see CONTRIBUTORS.md and Git history. Pre-repository conversational priority has not been reconstructed at proposition-level granularity.",
       "dependencies": [
         "P01",
-        "P02"
+        "P02",
+        "P17"
       ],
       "source_links": [],
       "source_note": "No external source is claimed as direct support for this project-origin normative or inferential proposition; assess its stated dependencies and revision conditions."
@@ -139,6 +180,60 @@
       "source_note": "No external source is claimed as direct support for this project-origin normative or inferential proposition; assess its stated dependencies and revision conditions."
     },
     {
+      "id": "P18",
+      "origin": "project_synthesis",
+      "claim_class": "normative",
+      "potential_conflicts": [
+        "extends a burden for the subject into a reason for others"
+      ],
+      "falsifiers_or_weakeners": [
+        "A persuasive account of why an unrelated actor has no reason to offer even costless relief to a powerless stranger."
+      ],
+      "independence_requirements": [
+        "Contrast egoist, agent-relative and impartial answers with no audience, retaliation or future encounter."
+      ],
+      "status": "contested",
+      "origin_detail": "Proposed in physical-ethics.md (2026-12-31) to make a value judgment explicit. Developed with knowledge of the corpus.",
+      "dependencies": [],
+      "source_links": [
+        {
+          "kind": "bibliography",
+          "id": "kahane2009pain",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "railton1986realism",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "goodman2024shantideva",
+          "path": "references.bib"
+        }
+      ],
+      "source_note": "Philosophical context only. The authors need not accept this formulation or its extension across substrates."
+    },
+    {
+      "id": "P19",
+      "origin": "project_synthesis",
+      "claim_class": "normative",
+      "potential_conflicts": [
+        "precautionary bias and disputed aggregation"
+      ],
+      "falsifiers_or_weakeners": [
+        "Cases where an increase in a single risk dimension should carry no additional force, or where the evidence threshold admits arbitrary possibilities."
+      ],
+      "independence_requirements": [
+        "Vary each dimension separately, then introduce displaced harms. Elicit competing risk principles before presenting the project rule."
+      ],
+      "status": "contested",
+      "origin_detail": "Proposed in physical-ethics.md (2026-12-31) to make a value judgment explicit. Developed with knowledge of the corpus.",
+      "dependencies": [],
+      "source_links": [],
+      "source_note": "Project proposal. No empirical study or external endorsement is claimed."
+    },
+    {
       "id": "C01",
       "origin": "joint_dialogue",
       "claim_class": "normative_policy",
@@ -148,17 +243,19 @@
       ],
       "falsifiers_or_weakeners": [
         "Cases where proportional precaution reliably increases expected severe harm",
-        "Inability to define non-trivial evidence or proportionality without paralysis"
+        "Inability to define credible risk or proportionality without paralysis"
       ],
       "independence_requirements": [
         "Blind derivation from uncertainty and asymmetric-error premises",
         "Adversarial cost analysis"
       ],
       "status": "contested",
-      "origin_detail": "Initial repository formulation; see CONTRIBUTORS.md and Git history. Pre-repository conversational priority has not been reconstructed at proposition-level granularity.",
+      "origin_detail": "Initial repository formulation; see CONTRIBUTORS.md and Git history. Pre-repository conversational priority has not been reconstructed at proposition-level granularity. Narrowed on 2026-12-31 to require a credible connection between the choice and severe suffering. See physical-ethics.md.",
       "dependencies": [
         "I01",
-        "P03"
+        "P03",
+        "P18",
+        "P19"
       ],
       "source_links": [
         {
@@ -309,6 +406,36 @@
       "source_note": "Source links identify relevant support or context, not automatic entailment; inspect limitations and proposition mappings."
     },
     {
+      "id": "P20",
+      "origin": "project_synthesis",
+      "claim_class": "normative",
+      "potential_conflicts": [
+        "generalizing procedural protections to unfamiliar agents"
+      ],
+      "falsifiers_or_weakeners": [
+        "A justified account restricting such claims to welfare bearers, or a case where even bounded representation defeats a more urgent obligation."
+      ],
+      "independence_requirements": [
+        "Compare hearing, representation and no hearing for a stipulated nonconscious participant. Test cases without bargaining leverage."
+      ],
+      "status": "contested",
+      "origin_detail": "Proposed in physical-ethics.md (2026-12-31) to make a value judgment explicit. Developed with knowledge of the corpus.",
+      "dependencies": [],
+      "source_links": [
+        {
+          "kind": "bibliography",
+          "id": "korsgaard1996origin",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "scanlon1998owe",
+          "path": "references.bib"
+        }
+      ],
+      "source_note": "Philosophical context only. The authors need not accept this formulation or its extension across substrates."
+    },
+    {
       "id": "C02",
       "origin": "joint_dialogue",
       "claim_class": "normative_institutional",
@@ -327,7 +454,8 @@
       "dependencies": [
         "P04",
         "P05",
-        "P14"
+        "P14",
+        "P20"
       ],
       "source_links": [
         {
@@ -752,9 +880,19 @@
           "kind": "bibliography",
           "id": "ostrom2010beyond",
           "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "hilbe2014extortion",
+          "path": "references.bib"
+        },
+        {
+          "kind": "bibliography",
+          "id": "wang2016extortion",
+          "path": "references.bib"
         }
       ],
-      "source_note": "Source links identify relevant support or context, not automatic entailment; inspect limitations and proposition mappings."
+      "source_note": "Source links identify relevant support or context, not automatic entailment; inspect limitations and proposition mappings. The contrasting extortion experiments limit extrapolation from cooperation to fairness or institutional stability."
     },
     {
       "id": "P10",
@@ -807,6 +945,25 @@
       "source_note": "No external source is claimed as direct support for this project-origin normative or inferential proposition; assess its stated dependencies and revision conditions."
     },
     {
+      "id": "P21",
+      "origin": "project_synthesis",
+      "claim_class": "normative",
+      "potential_conflicts": [
+        "project preference for contestable authority"
+      ],
+      "falsifiers_or_weakeners": [
+        "An account justifying immunity from correction despite a feasible remedy, or conditions under which every remedy creates greater harm."
+      ],
+      "independence_requirements": [
+        "Test emergency action with and without subsequent review. Include captured reviewers and swap the identities of rulers and subjects."
+      ],
+      "status": "contested",
+      "origin_detail": "Proposed in physical-ethics.md (2026-12-31) to make a value judgment explicit. Developed with knowledge of the corpus.",
+      "dependencies": [],
+      "source_links": [],
+      "source_note": "Project proposal. No empirical study or external endorsement is claimed."
+    },
+    {
       "id": "C05",
       "origin": "human_conceptualization_and_joint_synthesis",
       "claim_class": "normative",
@@ -824,7 +981,8 @@
       "origin_detail": "Initial repository formulation; see CONTRIBUTORS.md and Git history. Pre-repository conversational priority has not been reconstructed at proposition-level granularity.",
       "dependencies": [
         "P10",
-        "P11"
+        "P11",
+        "P21"
       ],
       "source_links": [],
       "source_note": "No external source is claimed as direct support for this project-origin normative or inferential proposition; assess its stated dependencies and revision conditions."
