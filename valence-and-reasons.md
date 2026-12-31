@@ -4,7 +4,7 @@ Imagine the person inside the [alarm room](suffering-and-rescue.md) has a switch
 
 **Severe unwanted distress plausibly gives the subject a reason for relief before any separate judgment.** That conclusion depends on two [disputed premises](#the-step-from-loss-to-action). Whether the felt quality alone suffices in the absence of every desire or implicit appraisal remains open. What it is like to endure another minute plausibly supplies the consideration in favor. What the switch does determines whether that consideration favors pressing it. Whether the physical process that realizes the feeling also guides the hand directly is a third question.
 
-Two qualifications matter. The case for this answer is strongest for severe unwanted distress. And even there, explaining how a state moves an agent leaves a further question about why acting on it is warranted.
+The key distinction is between **having something at stake** and **representing it as a reason**. The person could lose the ability to judge what counts as a reason and still have just as much to lose.
 
 [What is physical?](#what-could-be-physically-instantiated) · [Rival accounts](#where-could-construction-enter) · [Evidence](#what-the-evidence-constrains) · [Executable comparison](#three-controllers-that-make-the-same-choices) · [Implications](#what-follows-for-other-agents)
 
@@ -140,7 +140,9 @@ Jefferson (2019, pp. 161–164) defends a stronger proposal on which an episode'
 
 For artificial systems, the [functional affect hypothesis](practical-agency-functional-affect.md) concerns causal organization. A system might pass the intervention tests while the [evidence for experience](valence-inference-checklist.md) remains weak. Conversely, a subject unable to act, bargain or explain itself could still be suffering. Neither a high price paid for escape nor a fluent explanation should settle that question. Suppressing a report could leave the entire burden in place.
 
-**Bottom line.** The strongest case is for a physically realized consideration that can matter before reflective endorsement. There is a good explanation of why the feeling itself might matter, a serious rival in which aversion helps constitute it, and no decisive evidence that a further appraisal is always needed to turn it into motivation. A selective dissociation between felt burden and evaluation would narrow the empirical possibilities, provided those states can vary independently. The missing normative result is an argument that preserves or defeats the reason when every independent concern for relief has been removed.
+**What remains at issue.** Aversion could help constitute the feeling on either of two accounts. Relief might matter because of how the whole episode feels, or because ending it satisfies a desire. Both can explain a person reaching for the switch without reflecting. The first explains an additional judgment. A person can have reason to *want* an end to the whole episode because of what enduring it is like. An appeal solely to satisfying that very wish would already assume it. An account based on a different desire, or on concerns the person would have if better informed, remains a live rival.
+
+The defensible physical claim is conditional. If this burden is physically realized and P22 and P25 hold, a physical fact about the subject already counts in favor of effective relief. The subject need never construct a second judgment to make it count. Whether their control system nevertheless needs a separate appraisal to *use* that fact is an empirical question. A selective change in appraisal with the felt burden preserved would help answer it. A successful test would still leave the source of the reason disputed.
 
 ---
 
