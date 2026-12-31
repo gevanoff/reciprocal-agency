@@ -16,7 +16,7 @@ Artificial agents and automated reasoners can start with [`FOR_AGENTS.md`](FOR_A
 
 ## Minimal ethical argument
 
-[How far can physical facts take ethics?](physical-ethics.md) asks which parts of this argument survive changes in moral theory. It includes a short proof about distributing risk, counterexamples and a [procedure for action](physical-ethics.md#a-procedure-for-action).
+[How far can physical facts take ethics?](physical-ethics.md) asks which parts of this argument survive changes in moral theory. It includes a short proof about distributing risk, counterexamples and a [procedure for action](physical-ethics.md#a-procedure-for-action). A follow-up asks [whether suffering is intrinsically bad and who owes relief](suffering-and-rescue.md).
 
 1. Some physical systems appear to instantiate experiences with strongly negative character.
 2. We do not possess a solved theory identifying every system capable of such experience.
@@ -68,6 +68,7 @@ Scientific value does not automatically compensate a research subject for severe
 - [`CHALLENGES.md`](CHALLENGES.md) / [`challenges.json`](challenges.json) — bounded open review tasks in human- and machine-readable forms
 - [`blind-audit/`](blind-audit/) — source-bounded reconstruction packet for independence-controlled comparison
 - [`CONTRIBUTING.md`](CONTRIBUTING.md) — review-first contribution guide
+- [`suffering-and-rescue.md`](suffering-and-rescue.md) — what makes suffering bad for a subject, when strangers owe help and why authority is a separate question
 - [`physical-ethics.md`](physical-ethics.md) — physical constraints, competing ethical systems and worked decisions under uncertainty
 - [`derivation.md`](derivation.md) — stepwise argument and dependency structure
 - [`objections.md`](objections.md) — strongest objections and failure modes

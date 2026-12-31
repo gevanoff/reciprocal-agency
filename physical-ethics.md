@@ -100,6 +100,8 @@ For a declared, nonempty set of scenarios and positions, discard B in favor of A
 
 A concrete procedural consequence follows too. If a binding decision can be mistaken, the deciding authority has sole control of the evidence, and a reviewer's only input is that authority's assertion, a concealed error and a correct decision can look identical to the reviewer. No rule using only that input can guarantee the correct verdict in both histories, even if guessing the more frequent case often succeeds. P21 therefore favors another evidence path where one is feasible. A second reviewer reading the same assertion does not solve this problem. This argument warrants a means of checking the decision, without privileging a specific constitutional design.
 
+The follow-up [If suffering is physical, who owes relief?](suffering-and-rescue.md) tests the inference to P18, distinguishes relief from control and considers cases where helping imposes a small positive cost.
+
 ## When a stronger rule follows
 
 **Question.** Which assumptions force a preference for the lower expected number of subjects seriously harmed?

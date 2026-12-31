@@ -14,6 +14,8 @@ The repository should make uncertainty visible rather than smoothing it away.
 
 ## Moral theory
 
+[If suffering is physical, who owes relief?](suffering-and-rescue.md) examines the first and last questions below. It proposes a limited rescue duty, with [explicit objections and revision conditions](suffering-and-rescue.md#what-would-change-the-conclusions). The physical basis and scope of the obligation remain open.
+
 - Is suffering intrinsically bad because of its phenomenal character, or is that judgment derivative from something else?
 - Is positive valence intrinsically good, and if so does that generate reasons to create additional experiencers?
 - Are some catastrophic harms non-compensable by unrelated benefits to other subjects?
