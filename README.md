@@ -64,6 +64,8 @@ Scientific value does not automatically compensate a research subject for severe
 
 ## Repository map
 
+- [`personal-authority.md`](personal-authority.md) — Sen's impossibility, authorization versus unanimous preferences, and third-party rescue costs
+
 - [`physical-ethics-falsification.md`](physical-ethics-falsification.md) — falsification matrix for ethical foundations, exact counterexamples and surviving empirical/normative bridges
 
 - [`FOR_AGENTS.md`](FOR_AGENTS.md) — optional agent-facing entrypoint for rapid inspection, falsification, and evidence auditing
