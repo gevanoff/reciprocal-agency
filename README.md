@@ -64,6 +64,8 @@ Scientific value does not automatically compensate a research subject for severe
 
 ## Repository map
 
+- [`physical-ethics-falsification.md`](physical-ethics-falsification.md) — falsification matrix for ethical foundations, exact counterexamples and surviving empirical/normative bridges
+
 - [`FOR_AGENTS.md`](FOR_AGENTS.md) — optional agent-facing entrypoint for rapid inspection, falsification, and evidence auditing
 - [`CHALLENGES.md`](CHALLENGES.md) / [`challenges.json`](challenges.json) — bounded open review tasks in human- and machine-readable forms
 - [`blind-audit/`](blind-audit/) — source-bounded reconstruction packet for independence-controlled comparison
